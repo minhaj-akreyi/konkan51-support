@@ -1,0 +1,153 @@
+:root {
+  --emerald: #092e24;
+  --pine: #0f3a2e;
+  --forest: #144536;
+  --ivory: #f8f4e8;
+  --sage: #c9d6cc;
+  --gold: #d8b46a;
+  --rule: #1d5644;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--emerald);
+}
+body {
+  margin: 0;
+  color: var(--ivory);
+  font:
+    17px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    'Noto Sans',
+    sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.suits {
+  color: var(--gold);
+  letter-spacing: 0.6em;
+  font-size: 1.25rem;
+  margin-right: -0.6em;
+}
+.wordmark {
+  margin: 0.25rem 0 0;
+  color: var(--gold);
+  font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 2.4rem;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+}
+.tagline {
+  margin: 0.5rem 0 0;
+  color: var(--sage);
+  font-style: italic;
+}
+nav {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+nav a {
+  color: var(--emerald);
+  background: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.55rem 1.1rem;
+  border-radius: 0.75rem;
+}
+nav a:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--ivory);
+  outline-offset: 2px;
+}
+section {
+  background: var(--pine);
+  border: 1px solid var(--rule);
+  border-radius: 1.25rem;
+  padding: 1.5rem 1.5rem 1rem;
+  margin: 0 0 1.5rem;
+}
+h2 {
+  margin: 0 0 0.75rem;
+  color: var(--gold);
+  font-size: 1.35rem;
+}
+h3 {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 1.05rem;
+}
+p,
+ul {
+  margin: 0 0 0.9rem;
+}
+ul {
+  padding-left: 1.2rem;
+}
+a {
+  color: var(--gold);
+}
+.muted {
+  color: var(--sage);
+  font-size: 0.95rem;
+}
+footer {
+  text-align: center;
+  color: var(--sage);
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+.home-intro {
+  text-align: center;
+}
+.cards {
+  display: grid;
+  gap: 1rem;
+}
+.card-link {
+  display: block;
+  background: var(--pine);
+  border: 1px solid var(--rule);
+  border-radius: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  color: var(--ivory);
+  text-decoration: none;
+}
+.card-link strong {
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+.card-link span {
+  display: block;
+  color: var(--sage);
+}
+.back {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  color: var(--gold);
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+nav a[aria-current='page'] {
+  background: transparent;
+  color: var(--gold);
+  border: 2px solid var(--gold);
+}
