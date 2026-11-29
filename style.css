@@ -45,8 +45,10 @@ header {
   color: var(--gold);
   font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
   font-weight: 700;
-  font-size: 2.4rem;
-  letter-spacing: 0.08em;
+  /* "KONKAN? OKEY!" fits one line on small phones. */
+  font-size: clamp(1.5rem, 8.5vw, 2.4rem);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
   line-height: 1.15;
 }
 .tagline {
