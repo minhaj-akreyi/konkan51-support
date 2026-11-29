@@ -34,25 +34,52 @@ header {
   text-align: center;
   margin-bottom: 2.5rem;
 }
-.suits {
-  color: var(--gold);
-  letter-spacing: 0.6em;
-  font-size: 1.25rem;
-  margin-right: -0.6em;
+.emblem {
+  display: block;
+  margin: 0 auto -0.25rem;
+  width: 120px;
+  height: 120px;
 }
 .wordmark {
   margin: 0.25rem 0 0;
   color: var(--gold);
-  font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
   font-weight: 700;
-  /* "KONKAN? OKEY!" fits one line on small phones. */
-  font-size: clamp(1.5rem, 8.5vw, 2.4rem);
-  letter-spacing: 0.06em;
+  /* "Konkan? Okey!" fits one line on small phones. */
+  font-size: clamp(1.9rem, 10vw, 2.9rem);
   white-space: nowrap;
   line-height: 1.15;
 }
 .tagline {
-  margin: 0.5rem 0 0;
+  margin: 0.35rem 0 0;
+  color: var(--ivory);
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 1.15rem;
+}
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.9rem auto 0;
+  max-width: 22rem;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.8;
+}
+.divider span {
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 1.5px solid var(--gold);
+  transform: rotate(45deg);
+}
+.slogan {
+  margin: 0.6rem 0 0;
   color: var(--sage);
   font-style: italic;
 }
