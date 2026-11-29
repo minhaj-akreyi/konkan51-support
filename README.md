@@ -1,6 +1,6 @@
-# Konkan 51 Score Sheet: support and privacy
+# Konkan? Okey! Score Sheet: support and privacy
 
-Public pages for the Konkan 51 Score Sheet app (iPhone and Android), published with GitHub Pages:
+Public pages for the Konkan? Okey! Score Sheet app (iPhone and Android), published with GitHub Pages:
 
 - [Support](support.html)
 - [Privacy Policy](privacy.html)
